@@ -1,16 +1,16 @@
 # Voltage---Current-Characteristics-of-LED/LASER
 # Fiber Optic LED and LASER Characteristics
 
-## AIM
+# AIM
 - To study and plot the V-I characteristics of fiber optic LED (850 nm) source for the CW.  
 - To study  and plot the V-I characteristics of fiber optic LASER (1310 nm) source for the CW.  
 
 ---
-## EQUIPMENTS REQUIRED
+# EQUIPMENTS REQUIRED
 - FOM-1A module, Optical patch cords.
 - FOM-1B module, Optical patch cords.
 ---
-## PROCEDURE for LED CHARACTERISTICS
+# PROCEDURE for LED CHARACTERISTICS
 - Make sure that the FOM-1A module is OFF.
 - Keep the intensity control plot fully anticlockwise.
 - Keep signal selector switch on CW position.
@@ -20,7 +20,7 @@
 - Repeat the procedure for current readings in steps of 00.1 mA upto the 45mA. Record the current in mA and the corresponding voltage in volts.
 - Plot the graph for current (mA) vs Voltage (V).
 - Find out the Threshold Current \(I_th\) in mA from the I-V graph.
-## PROCEDURE for LASER CHARACTERISTICS
+# PROCEDURE for LASER CHARACTERISTICS
 - Make sure that the FOM-1B module is OFF.
 - Keep the intensity control plot fully anticlockwise.
 - Keep signal selector switch on CW position.
@@ -32,7 +32,7 @@
 - Find out the Threshold Current \(I_th\) in mA from the I-V graph.
 
 ---
-## THEORY
+# THEORY
 In an optical fiber communication system, the electrical signal is first converted into an optical signal using an **E/O conversion device** such as an LED. The optical signal is transmitted through the fiber and then retrieved in its original electrical form using an **O/E conversion device** such as a photo detector.
 
 Key points:
@@ -50,37 +50,34 @@ Key points:
   - Light must enter within this cone to be transmitted properly; otherwise, it refracts out of the core.  
 
 ---
-## Circuit diagram
+# Circuit diagram
 
 
 <img width="1200" height="1600" alt="LED" src="https://github.com/user-attachments/assets/63eb3148-1b18-48c6-9fc4-655e38172f32" />
 
 ---
 
-## TABULATION LED Characteristics (850 nm)
+# TABULATION LED Characteristics (850 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
-## TABULATION LASER Characteristics (1310 nm)
+# TABULATION LASER Characteristics (1310 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
----
+<img width="1280" height="989" alt="image" src="https://github.com/user-attachments/assets/bdb716be-2147-4d2a-b3ad-f9aadc0d2f66" />
 
-## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
 
----
+# MODEL GRAPH
+<img width="1042" height="1600" alt="image" src="https://github.com/user-attachments/assets/94a6e676-6a96-460a-ba43-992a981aa259" />
 
-## RESULT
+<img width="1020" height="1600" alt="image" src="https://github.com/user-attachments/assets/daa9c2a3-4663-4b3c-8389-3fb5f7b967b0" />
+
+
+
+# RESULT
 - The VI characteristics of the fiber optic LED and LASER were studied.  
+
+
+
+
 
